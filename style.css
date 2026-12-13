@@ -1,0 +1,29 @@
+:root{--deep:#000000;--panel:#05070d;--line:#0a5cff;--cyan:#00d9ff;--ice:#e4f6ff;--mute:#7a9cc6;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--deep);color:var(--ice);font:16px/1.45 'Exo 2',sans-serif;display:grid;grid-template-columns:370px 1fr;height:100vh}
+aside{background:var(--panel);border-right:1px solid var(--line);padding:22px;overflow:auto}
+h1,h2{font-family:'Chakra Petch',sans-serif;margin:0 0 14px}
+h1{font-size:30px;color:var(--cyan);text-shadow:0 0 18px #00d9ff88}
+h2{font-size:19px}
+input,select,button{font:inherit;color:var(--ice);background:var(--deep);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+input,select{width:100%;margin-bottom:10px}
+button{cursor:pointer}
+button:hover,button:focus-visible,input:focus-visible,select:focus-visible{border-color:var(--cyan);outline:none;box-shadow:0 0 10px #00d9ff66}
+.go{background:var(--cyan);color:var(--deep);font-weight:600;width:100%;margin-bottom:8px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+[hidden]{display:none!important}
+#status{color:var(--mute);min-height:22px}
+#list button{display:block;width:100%;text-align:left;margin-bottom:8px}
+#list b{color:var(--cyan)}
+#list small{display:block;color:var(--mute)}
+main{position:relative;min-height:0}
+#map{position:absolute;inset:0}
+#radar{position:absolute;inset:0;margin:auto;width:min(60vmin,420px);aspect-ratio:1;border-radius:50%;border:1px solid var(--cyan);background:conic-gradient(#00d9ff77,transparent 25%);animation:spin 2s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#radar{animation:none}}
+.gm-style-iw,.gm-style-iw *{color:#05070d}
+@media(max-width:720px){body{grid-template-columns:1fr;grid-template-rows:55vh auto;height:auto}main{order:-1}}
+aside{box-shadow:4px 0 24px #00d9ff55;z-index:1}
+h1{text-shadow:0 0 6px #00d9ff,0 0 24px #0a5cff}
+button,input,select{border-radius:2px;box-shadow:inset 0 0 8px #0a5cff55}
+.go{box-shadow:0 0 16px #00d9ff88}
